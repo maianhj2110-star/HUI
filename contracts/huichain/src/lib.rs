@@ -30,6 +30,7 @@ const LIFETIME_THRESHOLD: u32 = BUMP_AMOUNT - DAY_IN_LEDGERS;
 
 #[contracttype]
 #[derive(Clone, Copy, PartialEq, Eq, Debug)]
+#[repr(u32)]
 pub enum Status {
     Open = 0,
     Active = 1,
@@ -494,7 +495,7 @@ fn shuffle(env: &Env, members: &Vec<Address>) -> Vec<Address> {
     let prng = env.prng();
     let mut i = n - 1;
     while i > 0 {
-        let j = prng.u64_in_range(0..=(i as u64)) as u32;
+        let j = prng.gen_range(0..=(i as u64)) as u32;
         let a = result.get_unchecked(i);
         let b = result.get_unchecked(j);
         result.set(i, b);
