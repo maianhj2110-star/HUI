@@ -1,0 +1,25 @@
+# Rust / Soroban
+target/
+**/target/
+Cargo.lock
+*.wasm
+
+# Node / frontend
+node_modules/
+dist/
+.vite/
+*.local
+.DS_Store
+
+# Stellar CLI local identities / config (never commit secrets)
+.stellar/
+.soroban/
+*.secret
+.env
+.env.*
+!.env.example
+
+# Editor
+.idea/
+.vscode/
+*.swp

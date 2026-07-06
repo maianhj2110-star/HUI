@@ -1,0 +1,5 @@
+[toolchain]
+channel = "stable"
+# stellar-cli 27 / soroban-sdk 26 build to a wasm target; keep both available.
+targets = ["wasm32v1-none", "wasm32-unknown-unknown"]
+profile = "minimal"
