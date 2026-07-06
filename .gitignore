@@ -23,3 +23,10 @@ dist/
 .idea/
 .vscode/
 *.swp
+
+# stray env-test files (mount blocks deletion)
+.gittest
+ow.txt
+plainfile.txt
+r2.txt
+*.old.*
