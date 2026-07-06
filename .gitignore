@@ -30,3 +30,7 @@ ow.txt
 plainfile.txt
 r2.txt
 *.old.*
+
+# generated / backups
+deploy.out.env
+*.bundle
