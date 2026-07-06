@@ -1,0 +1,10 @@
+{
+  "name": "huichain-sim",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Runnable logic simulation mirroring the HuiChain Soroban contract",
+  "scripts": {
+    "test": "node huichain-sim.mjs"
+  }
+}
